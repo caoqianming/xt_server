@@ -6,7 +6,7 @@ from datetime import datetime
 from openpyxl import Workbook, styles
 from openpyxl.drawing.image import Image
 from openpyxl.utils import get_column_letter, column_index_from_string
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 
 
 def export_docx(template_path: str, context_data: dict, file_name: str):
